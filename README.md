@@ -38,6 +38,14 @@ npm run storybook
 Both components support light and dark themes.
 A DarkModeToggle button is included to switch between modes.
 
+### Screenshots
+
+![alt text](<src/assets/Screenshot 2025-08-22 172529.png>)#### InputField 
+
+#### DataTable
+![alt text](<src/assets/Screenshot 2025-08-22 172536.png>)
+
+
 📖 Storybook
 
 Storybook is included to preview all component states (default, error, loading, etc.).
