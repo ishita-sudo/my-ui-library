@@ -1,0 +1,32 @@
+# dependencies
+/node_modules
+
+# build outputs
+/dist
+/.vite
+/storybook-static
+
+# Storybook build cache
+/node_modules/.cache/storybook
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment variables
+.env
+.env.local
+.env.*.local
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# lock files (optional – keep if you want reproducible installs)
+/package-lock.json
+/pnpm-lock.yaml
+/yarn.lock
